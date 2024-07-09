@@ -19,6 +19,7 @@
 
 <br><br>
 - named / default export
+- 컴포넌트 화살표함수/함수선언문
 - 디렉토리 구조
     - **공통 컴포넌트**: `component` 아래 컴포넌트 이름으로 폴더를 만들고, 관련된 컴포넌트들을 해당 폴더에 작성
     - **상태 관리**: jotai atom, context
