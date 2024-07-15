@@ -41,7 +41,8 @@
     - **공통 컴포넌트**: `component` 아래 공통 컴포넌트 이름으로 폴더를 만들고, 관련된 컴포넌트들을 해당 폴더에 작성 **+ 인덱스 파일!**
     <img width="246" alt="스크린샷 2024-07-13 오후 3 58 13" src="https://github.com/user-attachments/assets/60c4d30c-9829-463c-b656-3fe7988b5e99">
 
-    - **페이지**: app > login (도메인 폴더) > LoginPage.tsx 등, 로그인페이지 관련 컴포넌트는 component > login > [로그인페이지 관련 컴포넌트].tsx
+    - **페이지**: app > login (도메인 폴더) > LoginPage.tsx 등 도메인 관련 페이지 컴포넌트
+      (cf. 페이지 관련 컴포넌트는 component > login (도메인 폴더) > [페이지 관련 컴포넌트].tsx)
     <img width="255" alt="스크린샷 2024-07-13 오후 4 02 18" src="https://github.com/user-attachments/assets/23bb467a-01e4-4a9a-a15e-8e64d8407d7b">  
 
     - **API**: tanstack query - use 훅으로 만들고, 도메인별로 폴더 분류. axios 호출도 훅과 같은 파일에 선언
